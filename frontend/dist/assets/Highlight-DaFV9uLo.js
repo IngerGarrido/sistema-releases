@@ -1,0 +1,1 @@
+import{aF as i,j as t,V as n}from"./index-Dt0raaN8.js";function m({text:r,q:e}){const h=i(r,e);return t.jsx(t.Fragment,{children:h.map((a,s)=>a.match?t.jsx("mark",{className:"search-hl",children:a.text},s):t.jsx(n.Fragment,{children:a.text},s))})}export{m as H};
